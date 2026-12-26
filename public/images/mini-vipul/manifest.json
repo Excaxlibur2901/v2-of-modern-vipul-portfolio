@@ -1,0 +1,161 @@
+{
+  "source": "media_1797880756427_156d74b1.jpg",
+  "base": {
+    "standing": {
+      "path": "/images/mini-vipul/base/standing.png",
+      "width": 245,
+      "height": 781
+    }
+  },
+  "expressions": {
+    "neutral": {
+      "path": "/images/mini-vipul/expressions/neutral.png",
+      "width": 110,
+      "height": 126
+    },
+    "smile": {
+      "path": "/images/mini-vipul/expressions/smile.png",
+      "width": 111,
+      "height": 128
+    },
+    "laugh": {
+      "path": "/images/mini-vipul/expressions/laugh.png",
+      "width": 112,
+      "height": 129
+    },
+    "thinking": {
+      "path": "/images/mini-vipul/expressions/thinking.png",
+      "width": 117,
+      "height": 129
+    },
+    "excited": {
+      "path": "/images/mini-vipul/expressions/excited.png",
+      "width": 113,
+      "height": 130
+    },
+    "wink": {
+      "path": "/images/mini-vipul/expressions/wink.png",
+      "width": 110,
+      "height": 128
+    },
+    "surprised": {
+      "path": "/images/mini-vipul/expressions/surprised.png",
+      "width": 115,
+      "height": 132
+    },
+    "cool": {
+      "path": "/images/mini-vipul/expressions/cool.png",
+      "width": 114,
+      "height": 129
+    }
+  },
+  "poses": {
+    "about": {
+      "path": "/images/mini-vipul/poses/about.png",
+      "width": 186,
+      "height": 217
+    },
+    "projects": {
+      "path": "/images/mini-vipul/poses/projects.png",
+      "width": 204,
+      "height": 203
+    },
+    "experience": {
+      "path": "/images/mini-vipul/poses/experience.png",
+      "width": 193,
+      "height": 234
+    },
+    "tech": {
+      "path": "/images/mini-vipul/poses/tech.png",
+      "width": 186,
+      "height": 224
+    },
+    "contact": {
+      "path": "/images/mini-vipul/poses/contact.png",
+      "width": 166,
+      "height": 226
+    }
+  },
+  "interactions": {
+    "idle": {
+      "path": "/images/mini-vipul/interactions/idle.png",
+      "width": 96,
+      "height": 125
+    },
+    "hover": {
+      "path": "/images/mini-vipul/interactions/hover.png",
+      "width": 102,
+      "height": 123
+    },
+    "click": {
+      "path": "/images/mini-vipul/interactions/click.png",
+      "width": 159,
+      "height": 131
+    },
+    "blink": {
+      "path": "/images/mini-vipul/interactions/blink.png",
+      "width": 86,
+      "height": 82
+    },
+    "breath": {
+      "path": "/images/mini-vipul/interactions/breath.png",
+      "width": 85,
+      "height": 80
+    },
+    "look-left": {
+      "path": "/images/mini-vipul/interactions/look-left.png",
+      "width": 82,
+      "height": 80
+    },
+    "look-right": {
+      "path": "/images/mini-vipul/interactions/look-right.png",
+      "width": 81,
+      "height": 81
+    },
+    "think": {
+      "path": "/images/mini-vipul/interactions/think.png",
+      "width": 82,
+      "height": 82
+    },
+    "celebrate": {
+      "path": "/images/mini-vipul/interactions/celebrate.png",
+      "width": 82,
+      "height": 83
+    },
+    "type": {
+      "path": "/images/mini-vipul/interactions/type.png",
+      "width": 90,
+      "height": 81
+    },
+    "read": {
+      "path": "/images/mini-vipul/interactions/read.png",
+      "width": 80,
+      "height": 82
+    },
+    "drink": {
+      "path": "/images/mini-vipul/interactions/drink.png",
+      "width": 89,
+      "height": 84
+    },
+    "yawn": {
+      "path": "/images/mini-vipul/interactions/yawn.png",
+      "width": 81,
+      "height": 81
+    },
+    "wave": {
+      "path": "/images/mini-vipul/interactions/wave.png",
+      "width": 90,
+      "height": 85
+    },
+    "thumbs-up": {
+      "path": "/images/mini-vipul/interactions/thumbs-up.png",
+      "width": 81,
+      "height": 83
+    },
+    "heart": {
+      "path": "/images/mini-vipul/interactions/heart.png",
+      "width": 90,
+      "height": 85
+    }
+  }
+}

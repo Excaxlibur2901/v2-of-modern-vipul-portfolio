@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FFF8F2" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vipul-portfolio-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#0c0b0a');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Vipul Ahirrao — Portfolio | AIML Student &amp; Developer</title>
+    <meta
+      name="description"
+      content="Vipul Ahirrao is a B.Tech Artificial Intelligence & Machine Learning student at RCPCOEP, Shirpur, based in Parola, Jalgaon, Maharashtra."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#FFF8F2] text-[#171717] antialiased transition-colors duration-500 selection:bg-[#F36B21]/20 selection:text-[#171717] dark:bg-[#0c0b0a] dark:text-[#f4ede2] dark:selection:bg-[#ea6a19]/30 dark:selection:text-[#f4ede2]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

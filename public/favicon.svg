@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#fbf7f2" stroke="#eb610e" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="10" y="43" fill="#12100e" font-family="Georgia, serif" font-weight="700" font-size="30" letter-spacing="-2">VA</text>
+  <rect x="44" y="38" width="12" height="5" rx="1" fill="#eb610e"/>
+</svg>

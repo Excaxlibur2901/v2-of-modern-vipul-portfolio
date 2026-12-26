@@ -1,0 +1,42 @@
+/* Restrained CSS idle animations for Mini Vipul */
+
+@keyframes mv-breathe {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -3px, 0) scale(1.012);
+  }
+}
+
+@keyframes mv-soft-shadow {
+  0%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0.42;
+  }
+  50% {
+    transform: scaleX(0.92);
+    opacity: 0.28;
+  }
+}
+
+.mv-idle-motion {
+  animation: mv-breathe 4.4s ease-in-out infinite;
+  transform-origin: bottom center;
+  will-change: transform;
+}
+
+.mv-shadow-pulse {
+  animation: mv-soft-shadow 4.4s ease-in-out infinite;
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mv-idle-motion,
+  .mv-shadow-pulse {
+    animation: none !important;
+  }
+}
